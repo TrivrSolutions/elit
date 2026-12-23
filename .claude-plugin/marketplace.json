@@ -1,0 +1,14 @@
+{
+  "name": "trivr-elit",
+  "description": "ELIT, a free skill from Trivr Solutions LLC",
+  "owner": {
+    "name": "Trivr Solutions LLC"
+  },
+  "plugins": [
+    {
+      "name": "elit",
+      "source": "./",
+      "description": "Explain Like Intended Target. Explains any concept for the specific person you are explaining it to."
+    }
+  ]
+}

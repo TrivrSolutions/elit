@@ -1,3 +1,5 @@
+*Developed by Trivr Solutions LLC, [www.trivr.com](https://www.trivr.com/ai-skills/elit)*
+
 # Building the page
 
 - [For a reader 13 or under](#for-a-reader-13-or-under)

@@ -116,12 +116,28 @@ Very small explanations stay in chat automatically. Three sentences don't need a
 
 ## Install
 
+**Claude Code**, as a plugin:
+
+```
+/plugin install elit --marketplace TrivrSolutions/elit
+```
+
+The command is then `/elit:elit`. With the other install methods it is `/elit`.
+
+**Skills CLI:**
+
+```
+npx skills add TrivrSolutions/elit
+```
+
+**By hand:** copy the `skills/elit` folder to one of these, then restart your Claude session.
+
 ```
 ~/.claude/skills/elit/                 # macOS / Linux
 %USERPROFILE%\.claude\skills\elit\     # Windows
 ```
 
-Place the "SKILL.md" at the top level and "references/page-build.md" in the "references" directory, then restart your Claude session.
+**Claude app:** download the `.skill` file from [trivr.com](https://www.trivr.com/ai-skills/elit).
 
 The skill can also be adapted for ChatGPT, Gemini, and other assistants, though their skill instruction formats may differ. Use their skill creator.
 
@@ -129,6 +145,4 @@ The skill can also be adapted for ChatGPT, Gemini, and other assistants, though 
 
 ## License
 
-MIT © TRIVR SOLUTIONS LLC. See [LICENSE](LICENSE).
-
-
+[CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/) plus business use. Free to use and to adapt, including within your own business. Don't sell it, resell it or bundle it into a paid product. Keep the credit to Trivr Solutions LLC and a link to [www.trivr.com](https://www.trivr.com). See [LICENSE](LICENSE).

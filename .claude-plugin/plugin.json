@@ -1,0 +1,14 @@
+{
+  "name": "elit",
+  "displayName": "ELIT",
+  "version": "1.1",
+  "description": "Explain Like Intended Target. Explains any concept for the specific person you are explaining it to.",
+  "author": {
+    "name": "Trivr Solutions LLC",
+    "url": "https://www.trivr.com"
+  },
+  "homepage": "https://www.trivr.com/ai-skills/elit",
+  "repository": "https://github.com/TrivrSolutions/elit",
+  "license": "CC-BY-NC-4.0",
+  "keywords": ["agent-skills", "claude-code", "explanations", "education", "eli5"]
+}
